@@ -38,10 +38,10 @@ export default function Home() {
               </h4>
               <div className="space-y-2 text-sm text-gray-300">
                 <p data-testid="text-footer-address">
-                  DRDA Market, Jind, Haryana 126102
+                  Basement of Patanjali Store, Old Busstand Gali, opp. D.R.D.A, Huda Market, DC Colony, Jind, Haryana 126102
                 </p>
                 <p data-testid="text-footer-phone">
-                  +91 98765 43210
+                  +91 94166 77234
                 </p>
                 <p data-testid="text-footer-email">
                   info@elitelibrary.com

@@ -6,12 +6,12 @@ import { MapPin, Clock, Phone, Calendar } from "lucide-react"
 export default function Locations() {
   const handleDirections = () => {
     console.log('Opening Google Maps directions')
-    window.open('https://maps.google.com/?q=DRDA+Market+Jind', '_blank')
+    window.open('https://www.google.com/maps/dir/?api=1&destination=29.3127471,76.328026', '_blank')
   }
 
   const handleCall = () => {
     console.log('Calling library')
-    window.open('tel:+919876543210', '_self')
+    window.open('tel:+919416677234', '_self')
   }
 
   return (
@@ -43,7 +43,7 @@ export default function Locations() {
               {/* Google Maps Embed */}
               <div className="aspect-video rounded-lg overflow-hidden" data-testid="map-current-location">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3432.123!2d76.315!3d29.315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDE4JzU0LjAiTiA3NsKwMTgnNTQuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.835!2d76.328026!3d29.3127471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391205f4aadb5cd5%3A0x6ed8cb1f2e13a245!2sElite%20Library%2C%20Jind!5e0!3m2!1sen!2sin!4v1677834502321"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -60,10 +60,11 @@ export default function Locations() {
                   <MapPin className="w-5 h-5 text-accent mt-0.5" />
                   <div>
                     <p className="font-medium" data-testid="text-address">
-                      Elite Library, DRDA Market
+                      Elite Library
                     </p>
-                    <p className="text-muted-foreground" data-testid="text-address-detail">
-                      Jind, Haryana 126102
+                    <p className="text-muted-foreground text-sm" data-testid="text-address-detail">
+                      Basement of Patanjali Store, Old Busstand Gali, 
+                      opp. D.R.D.A, Huda Market, DC Colony, Jind, Haryana 126102
                     </p>
                   </div>
                 </div>
@@ -84,7 +85,7 @@ export default function Locations() {
                   <Phone className="w-5 h-5 text-accent" />
                   <div>
                     <p className="font-medium" data-testid="text-phone">
-                      +91 98765 43210
+                      +91 94166 77234
                     </p>
                     <p className="text-muted-foreground text-sm" data-testid="text-phone-detail">
                       Call for inquiries and bookings

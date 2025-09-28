@@ -39,12 +39,12 @@ export default function Contact() {
     {
       icon: <MapPin className="w-6 h-6" />,
       title: "Address",
-      details: ["Elite Library, DRDA Market", "Jind, Haryana 126102"]
+      details: ["Basement of Patanjali Store, Old Busstand Gali", "opp. D.R.D.A, Huda Market, DC Colony, Jind, Haryana 126102"]
     },
     {
       icon: <Phone className="w-6 h-6" />,
       title: "Phone",
-      details: ["+91 98765 43210", "Available 24/7"]
+      details: ["+91 94166 77234", "Available 24/7"]
     },
     {
       icon: <Mail className="w-6 h-6" />,
