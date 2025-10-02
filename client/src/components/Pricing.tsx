@@ -27,7 +27,7 @@ export default function Pricing() {
       ]
     },
     {
-      name: "Half Day Monthly",
+      name: "Half Day",
       price: "₹599",
       duration: "per month",
       popular: false,
@@ -92,11 +92,11 @@ export default function Pricing() {
                 </Badge>
               )}
               
-              <CardHeader className="text-center pb-8">
-                <CardTitle className="text-2xl font-bold" data-testid={`text-plan-name-${index}`}>
+              <CardHeader className="text-center pb-4">
+                <CardTitle className="text-xl font-bold mb-6" data-testid={`text-plan-name-${index}`}>
                   {plan.name}
                 </CardTitle>
-                <div className="mt-4">
+                <div>
                   <span className="text-4xl font-bold text-primary" data-testid={`text-plan-price-${index}`}>
                     {plan.price}
                   </span>

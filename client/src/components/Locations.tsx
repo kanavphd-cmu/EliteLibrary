@@ -15,7 +15,7 @@ export default function Locations() {
   }
 
   return (
-    <section id="locations" className="py-20">
+    <section id="locations" className="pb-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="text-locations-title">

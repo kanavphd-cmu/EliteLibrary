@@ -1,4 +1,3 @@
-import { Card, CardContent } from "@/components/ui/card"
 import { BookOpen, Users, Lightbulb, Target } from "lucide-react"
 
 export default function About() {
@@ -38,21 +37,19 @@ export default function About() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((feature, index) => (
-            <Card key={index} className="text-center hover-elevate">
-              <CardContent className="p-6">
-                <div className="flex justify-center mb-4" data-testid={`icon-feature-${index}`}>
-                  {feature.icon}
-                </div>
-                <h3 className="text-lg font-semibold mb-2" data-testid={`text-feature-title-${index}`}>
-                  {feature.title}
-                </h3>
-                <p className="text-muted-foreground text-sm" data-testid={`text-feature-description-${index}`}>
-                  {feature.description}
-                </p>
-              </CardContent>
-            </Card>
+            <div key={index} className="text-center">
+              <div className="flex justify-center mb-4" data-testid={`icon-feature-${index}`}>
+                {feature.icon}
+              </div>
+              <h3 className="text-lg font-semibold mb-2" data-testid={`text-feature-title-${index}`}>
+                {feature.title}
+              </h3>
+              <p className="text-muted-foreground text-sm" data-testid={`text-feature-description-${index}`}>
+                {feature.description}
+              </p>
+            </div>
           ))}
         </div>
 
