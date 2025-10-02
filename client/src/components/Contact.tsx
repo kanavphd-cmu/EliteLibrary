@@ -5,7 +5,6 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { MapPin, Phone, Mail, Clock } from "lucide-react"
 import { useToast } from "@/hooks/use-toast"
-import paymentQR from "@assets/IMG_2557_1759079760286.jpg"
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -39,7 +38,7 @@ export default function Contact() {
     {
       icon: <MapPin className="w-6 h-6" />,
       title: "Address",
-      details: ["Basement of Patanjali Store, Old Busstand Gali", "opp. D.R.D.A, Huda Market, DC Colony, Jind, Haryana 126102"]
+      details: ["Basement of Patanjali Store,", "DRDA Market, Jind"]
     },
     {
       icon: <Phone className="w-6 h-6" />,
@@ -100,31 +99,6 @@ export default function Contact() {
                 </Card>
               ))}
             </div>
-
-            {/* Payment QR Code */}
-            <Card className="hover-elevate">
-              <CardHeader>
-                <CardTitle className="text-center" data-testid="text-payment-title">
-                  Quick Payment
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="text-center">
-                <div className="max-w-xs mx-auto">
-                  <img
-                    src={paymentQR}
-                    alt="Payment QR Code"
-                    className="w-full h-auto rounded-lg"
-                    data-testid="img-payment-qr"
-                  />
-                  <p className="text-sm text-muted-foreground mt-4" data-testid="text-payment-description">
-                    Scan to pay using any UPI app
-                  </p>
-                  <p className="text-xs text-muted-foreground mt-2" data-testid="text-payment-id">
-                    UPI ID: cajindashok@okicici
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
           </div>
 
           {/* Contact Form */}

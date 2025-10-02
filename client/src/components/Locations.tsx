@@ -6,7 +6,7 @@ import { MapPin, Clock, Phone, Calendar } from "lucide-react"
 export default function Locations() {
   const handleDirections = () => {
     console.log('Opening Google Maps directions')
-    window.open('https://www.google.com/maps/dir/?api=1&destination=29.3127471,76.328026', '_blank')
+    window.open('https://maps.app.goo.gl/KvQ2DTKxsKi3rVoGA', '_blank')
   }
 
   const handleCall = () => {
@@ -60,11 +60,7 @@ export default function Locations() {
                   <MapPin className="w-5 h-5 text-accent mt-0.5" />
                   <div>
                     <p className="font-medium" data-testid="text-address">
-                      Elite Library
-                    </p>
-                    <p className="text-muted-foreground text-sm" data-testid="text-address-detail">
-                      Basement of Patanjali Store, Old Busstand Gali, 
-                      opp. D.R.D.A, Huda Market, DC Colony, Jind, Haryana 126102
+                      Basement of Patanjali Store, DRDA Market, Jind
                     </p>
                   </div>
                 </div>

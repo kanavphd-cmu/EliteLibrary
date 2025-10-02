@@ -27,8 +27,22 @@ export default function Pricing() {
       ]
     },
     {
+      name: "Half Day Monthly",
+      price: "₹600",
+      duration: "per month",
+      popular: false,
+      features: [
+        "Half day access daily",
+        "Comfortable seating",
+        "Free Wi-Fi",
+        "Air conditioning",
+        "Locker facility",
+        "Study materials support"
+      ]
+    },
+    {
       name: "Monthly Plan",
-      price: "₹1,200",
+      price: "₹1,000",
       duration: "per month",
       popular: true,
       features: [
@@ -43,7 +57,7 @@ export default function Pricing() {
     },
     {
       name: "Quarterly Plan",
-      price: "₹3,000",
+      price: "₹2,500",
       duration: "3 months",
       popular: false,
       features: [
@@ -71,7 +85,7 @@ export default function Pricing() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {pricingPlans.map((plan, index) => (
             <Card 
               key={index} 
