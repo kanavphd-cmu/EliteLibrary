@@ -5,7 +5,6 @@ import Locations from "@/components/Locations"
 import Gallery from "@/components/Gallery"
 import Instagram from "@/components/Instagram"
 import Pricing from "@/components/Pricing"
-import Contact from "@/components/Contact"
 import { Instagram as InstagramIcon, Facebook } from "lucide-react"
 
 export default function Home() {
@@ -16,10 +15,9 @@ export default function Home() {
         <Hero />
         <About />
         <Locations />
-        <Gallery />
         <Instagram />
         <Pricing />
-        <Contact />
+        <Gallery />
       </main>
       
       {/* Footer */}

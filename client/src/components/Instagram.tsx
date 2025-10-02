@@ -44,13 +44,21 @@ export default function Instagram() {
               Follow Us on Instagram
             </h2>
           </div>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-instagram-description">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-6" data-testid="text-instagram-description">
             Stay updated with the latest from Elite Library. See our facilities, student success stories, and daily updates.
           </p>
+          <Button 
+            onClick={handleVisitInstagram}
+            size="lg"
+            data-testid="button-visit-instagram"
+          >
+            <InstagramIcon className="w-5 h-5 mr-2" />
+            Visit Our Instagram
+          </Button>
         </div>
 
         {/* Instagram Posts Grid */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12 justify-items-center">
+        <div className="grid md:grid-cols-2 gap-8 justify-items-center">
           {/* First Instagram Post */}
           <blockquote 
             className="instagram-media" 
@@ -96,41 +104,6 @@ export default function Instagram() {
               View this post on Instagram
             </a>
           </blockquote>
-        </div>
-
-        {/* Call to Action */}
-        <div className="max-w-3xl mx-auto">
-          <div className="space-y-6 text-center">
-            <h3 className="text-2xl font-bold mb-4" data-testid="text-cta-title">
-              Join Our Community
-            </h3>
-            <p className="text-muted-foreground text-lg mb-6" data-testid="text-cta-description">
-              Follow @elitelibraryjind on Instagram for daily updates, facility tours, student success stories, special offers, and study motivation!
-            </p>
-            <Button 
-              onClick={handleVisitInstagram}
-              className="mx-auto"
-              size="lg"
-              data-testid="button-visit-instagram"
-            >
-              <InstagramIcon className="w-5 h-5 mr-2" />
-              Visit Our Instagram
-            </Button>
-          </div>
-        </div>
-
-        <div className="mt-12 text-center">
-          <p className="text-muted-foreground" data-testid="text-instagram-handle">
-            Follow us <a 
-              href="https://www.instagram.com/elitelibraryjind/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-primary font-semibold hover:underline"
-              data-testid="link-instagram-handle"
-            >
-              @elitelibraryjind
-            </a> for daily updates
-          </p>
         </div>
       </div>
     </section>
