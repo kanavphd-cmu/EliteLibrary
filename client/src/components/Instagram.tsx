@@ -50,8 +50,9 @@ export default function Instagram() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Instagram Embed */}
+        {/* Instagram Posts Grid */}
+        <div className="grid md:grid-cols-2 gap-8 mb-12">
+          {/* First Instagram Post */}
           <Card className="p-6 flex items-center justify-center bg-white">
             <blockquote 
               className="instagram-media" 
@@ -68,7 +69,7 @@ export default function Instagram() {
                 padding: 0,
                 width: 'calc(100% - 2px)'
               }}
-              data-testid="embed-instagram-reel"
+              data-testid="embed-instagram-reel-1"
             >
               <a href="https://www.instagram.com/p/DOAIkITjMqd/" target="_blank" rel="noopener noreferrer">
                 View this post on Instagram
@@ -76,31 +77,44 @@ export default function Instagram() {
             </blockquote>
           </Card>
 
-          {/* Call to Action */}
-          <div className="space-y-6">
-            <h3 className="text-2xl font-bold" data-testid="text-cta-title">
+          {/* Second Instagram Post */}
+          <Card className="p-6 flex items-center justify-center bg-white">
+            <blockquote 
+              className="instagram-media" 
+              data-instgrm-permalink="https://www.instagram.com/p/DMpOgPtzu1O/"
+              data-instgrm-version="14"
+              style={{
+                background: '#FFF',
+                border: 0,
+                borderRadius: '3px',
+                boxShadow: '0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15)',
+                margin: '1px',
+                maxWidth: '540px',
+                minWidth: '326px',
+                padding: 0,
+                width: 'calc(100% - 2px)'
+              }}
+              data-testid="embed-instagram-post-2"
+            >
+              <a href="https://www.instagram.com/p/DMpOgPtzu1O/" target="_blank" rel="noopener noreferrer">
+                View this post on Instagram
+              </a>
+            </blockquote>
+          </Card>
+        </div>
+
+        {/* Call to Action */}
+        <div className="max-w-3xl mx-auto">
+          <div className="space-y-6 text-center">
+            <h3 className="text-2xl font-bold mb-4" data-testid="text-cta-title">
               Join Our Community
             </h3>
-            <p className="text-muted-foreground text-lg" data-testid="text-cta-description">
-              Follow @elitelibraryjind on Instagram for:
+            <p className="text-muted-foreground text-lg mb-6" data-testid="text-cta-description">
+              Follow @elitelibraryjind on Instagram for daily updates, facility tours, student success stories, special offers, and study motivation!
             </p>
-            <ul className="space-y-3">
-              {[
-                "Daily facility updates and tours",
-                "Student testimonials and success stories",
-                "Special offers and announcements",
-                "Study tips and motivation",
-                "Behind-the-scenes content"
-              ].map((item, index) => (
-                <li key={index} className="flex items-start space-x-3" data-testid={`text-benefit-${index}`}>
-                  <InstagramIcon className="w-5 h-5 text-accent flex-shrink-0 mt-1" />
-                  <span className="text-muted-foreground">{item}</span>
-                </li>
-              ))}
-            </ul>
             <Button 
               onClick={handleVisitInstagram}
-              className="w-full sm:w-auto"
+              className="mx-auto"
               size="lg"
               data-testid="button-visit-instagram"
             >
