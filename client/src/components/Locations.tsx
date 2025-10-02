@@ -117,7 +117,7 @@ export default function Locations() {
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-lg" data-testid="text-upcoming-title-1">
-                    District Shopping Complex
+                    District Shopping Complex, Jind
                   </CardTitle>
                   <Badge variant="secondary" data-testid="badge-status-upcoming-1">
                     Coming Soon

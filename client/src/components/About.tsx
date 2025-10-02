@@ -56,40 +56,6 @@ export default function About() {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-            <Card className="p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-members">
-                100+
-              </div>
-              <div className="text-sm text-muted-foreground" data-testid="text-stat-members-label">
-                Active Members
-              </div>
-            </Card>
-            <Card className="p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-hours">
-                10k+
-              </div>
-              <div className="text-sm text-muted-foreground" data-testid="text-stat-hours-label">
-                Study Hours
-              </div>
-            </Card>
-            <Card className="p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-success">
-                95%
-              </div>
-              <div className="text-sm text-muted-foreground" data-testid="text-stat-success-label">
-                Success Rate
-              </div>
-            </Card>
-            <Card className="p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-satisfaction">
-                4.9/5
-              </div>
-              <div className="text-sm text-muted-foreground" data-testid="text-stat-satisfaction-label">
-                Satisfaction
-              </div>
-            </Card>
-        </div>
       </div>
     </section>
   )

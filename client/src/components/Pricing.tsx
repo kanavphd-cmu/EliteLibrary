@@ -133,20 +133,6 @@ export default function Pricing() {
           ))}
         </div>
 
-        <div className="mt-12 text-center">
-          <p className="text-muted-foreground mb-4" data-testid="text-pricing-note">
-            All plans include access to our premium study environment and basic amenities.
-          </p>
-          <p className="text-sm text-muted-foreground" data-testid="text-pricing-contact">
-            Need a custom plan? <button 
-              onClick={handleContact}
-              className="text-primary hover:underline font-medium"
-              data-testid="button-custom-plan"
-            >
-              Contact us
-            </button> for enterprise and group discounts.
-          </p>
-        </div>
       </div>
     </section>
   )
