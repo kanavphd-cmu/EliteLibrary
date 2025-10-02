@@ -3,9 +3,10 @@ import Hero from "@/components/Hero"
 import About from "@/components/About"
 import Locations from "@/components/Locations"
 import Gallery from "@/components/Gallery"
+import Instagram from "@/components/Instagram"
 import Pricing from "@/components/Pricing"
 import Contact from "@/components/Contact"
-import { Instagram, Facebook } from "lucide-react"
+import { Instagram as InstagramIcon, Facebook } from "lucide-react"
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <About />
         <Locations />
         <Gallery />
+        <Instagram />
         <Pricing />
         <Contact />
       </main>
@@ -81,7 +83,7 @@ export default function Home() {
                   aria-label="Instagram"
                   data-testid="link-instagram"
                 >
-                  <Instagram size={24} />
+                  <InstagramIcon size={24} />
                 </a>
                 <a 
                   href="https://www.facebook.com/p/Elite-Library-Jind-61579023485812/"
