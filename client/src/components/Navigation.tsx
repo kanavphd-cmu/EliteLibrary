@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Menu, X } from "lucide-react"
-import eliteLibraryLogo from "@assets/elite_library_logo-final_1759079770624.webp"
+import eliteLibraryLogo from "@assets/elite_logo_1759441387794.png"
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -32,8 +32,7 @@ export default function Navigation() {
             <img 
               src={eliteLibraryLogo} 
               alt="Elite Library" 
-              className="h-10 w-10 mr-3 rounded-full"
-              style={{ mixBlendMode: 'multiply' }}
+              className="h-10 w-10 mr-3"
               data-testid="logo-nav"
             />
             <span className="font-bold text-xl text-primary" data-testid="text-brand-name">

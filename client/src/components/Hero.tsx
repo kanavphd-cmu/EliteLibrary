@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button"
-import eliteLibraryLogo from "@assets/elite_library_logo-final_1759079770624.webp"
+import eliteLibraryLogo from "@assets/elite_logo_1759441387794.png"
 import heroImage from "@assets/IMG_2542_1759079760285.jpg"
 
 export default function Hero() {
@@ -27,8 +27,7 @@ export default function Hero() {
         <img 
           src={eliteLibraryLogo} 
           alt="Elite Library Logo" 
-          className="w-32 h-32 mx-auto mb-8 rounded-full"
-          style={{ mixBlendMode: 'multiply' }}
+          className="w-32 h-32 mx-auto mb-8"
           data-testid="logo-hero"
         />
         
