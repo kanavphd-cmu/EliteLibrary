@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button"
-import eliteLibraryLogo from "@assets/elite_logo_1759441387794.png"
 import heroImage from "@assets/IMG_2542_1759079760285.jpg"
 
 export default function Hero() {
@@ -24,13 +23,6 @@ export default function Hero() {
       
       {/* Content */}
       <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
-        <img 
-          src={eliteLibraryLogo} 
-          alt="Elite Library Logo" 
-          className="w-32 h-32 mx-auto mb-8"
-          data-testid="logo-hero"
-        />
-        
         <h1 className="text-5xl md:text-6xl font-bold mb-6" data-testid="text-hero-title">
           Elite Library
         </h1>
