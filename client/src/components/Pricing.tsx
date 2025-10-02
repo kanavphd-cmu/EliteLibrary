@@ -15,7 +15,7 @@ export default function Pricing() {
   const pricingPlans = [
     {
       name: "Daily Pass",
-      price: "₹50",
+      price: "₹49",
       duration: "per day",
       popular: false,
       features: [
@@ -28,7 +28,7 @@ export default function Pricing() {
     },
     {
       name: "Half Day Monthly",
-      price: "₹600",
+      price: "₹599",
       duration: "per month",
       popular: false,
       features: [
@@ -40,7 +40,7 @@ export default function Pricing() {
     },
     {
       name: "Monthly Plan",
-      price: "₹1,000",
+      price: "₹999",
       duration: "per month",
       popular: true,
       features: [
@@ -53,7 +53,7 @@ export default function Pricing() {
     },
     {
       name: "Quarterly Plan",
-      price: "₹2,500",
+      price: "₹2,499",
       duration: "3 months",
       popular: false,
       features: [
@@ -71,12 +71,9 @@ export default function Pricing() {
     <section id="pricing" className="py-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="text-pricing-title">
+          <h2 className="text-4xl font-bold text-foreground" data-testid="text-pricing-title">
             Membership Plans
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-pricing-description">
-            Choose the plan that best fits your study needs and schedule
-          </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">

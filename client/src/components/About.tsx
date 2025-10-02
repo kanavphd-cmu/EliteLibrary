@@ -56,22 +56,7 @@ export default function About() {
           ))}
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h3 className="text-2xl font-bold mb-4" data-testid="text-mission-title">
-              Our Mission
-            </h3>
-            <p className="text-muted-foreground mb-4" data-testid="text-mission-description">
-              At Elite Library, we believe that the right environment can transform your learning experience. 
-              We provide premium co-reading spaces where students and professionals can focus, collaborate, and excel.
-            </p>
-            <p className="text-muted-foreground" data-testid="text-mission-vision">
-              Our vision is to create a network of elite learning spaces across India, starting with Jind and expanding 
-              to serve learners everywhere with world-class facilities and a supportive community.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
             <Card className="p-6 text-center">
               <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-members">
                 100+
@@ -104,7 +89,6 @@ export default function About() {
                 Satisfaction
               </div>
             </Card>
-          </div>
         </div>
       </div>
     </section>
