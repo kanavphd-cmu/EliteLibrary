@@ -32,7 +32,8 @@ export default function Navigation() {
             <img 
               src={eliteLibraryLogo} 
               alt="Elite Library" 
-              className="h-10 w-10 mr-3"
+              className="h-10 w-10 mr-3 rounded-full"
+              style={{ mixBlendMode: 'multiply' }}
               data-testid="logo-nav"
             />
             <span className="font-bold text-xl text-primary" data-testid="text-brand-name">

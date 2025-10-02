@@ -129,7 +129,7 @@ export default function Locations() {
                   <div className="flex items-start space-x-3">
                     <MapPin className="w-4 h-4 text-accent mt-0.5" />
                     <p className="text-sm text-muted-foreground" data-testid="text-upcoming-address-1">
-                      District Shopping Complex, Jind
+                      Near Gold's Gym, HUDA Market, Opp. SP Kothi, Urban Estate, Jind
                     </p>
                   </div>
                   <div className="flex items-center space-x-3">
@@ -167,7 +167,7 @@ export default function Locations() {
                   <div className="flex items-center space-x-3">
                     <Calendar className="w-4 h-4 text-accent" />
                     <p className="text-sm font-medium" data-testid="text-upcoming-date-2">
-                      Opening April 2026
+                      Opening June 2026
                     </p>
                   </div>
                   <p className="text-sm text-muted-foreground" data-testid="text-upcoming-description-2">

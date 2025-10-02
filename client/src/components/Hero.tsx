@@ -27,7 +27,8 @@ export default function Hero() {
         <img 
           src={eliteLibraryLogo} 
           alt="Elite Library Logo" 
-          className="w-32 h-32 mx-auto mb-8"
+          className="w-32 h-32 mx-auto mb-8 rounded-full"
+          style={{ mixBlendMode: 'multiply' }}
           data-testid="logo-hero"
         />
         

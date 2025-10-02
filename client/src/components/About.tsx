@@ -74,7 +74,7 @@ export default function About() {
           <div className="grid grid-cols-2 gap-4">
             <Card className="p-6 text-center">
               <div className="text-3xl font-bold text-primary mb-2" data-testid="text-stat-members">
-                500+
+                100+
               </div>
               <div className="text-sm text-muted-foreground" data-testid="text-stat-members-label">
                 Active Members
