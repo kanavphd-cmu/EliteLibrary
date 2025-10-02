@@ -51,8 +51,8 @@ export default function Instagram() {
         </div>
 
         {/* Instagram Posts Grid */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
-          {/* First Instagram Post */}
+        <div className="grid lg:grid-cols-2 gap-8 mb-12">
+          {/* First Instagram Post - Full Height */}
           <Card className="p-6 flex items-center justify-center bg-white">
             <blockquote 
               className="instagram-media" 
@@ -77,30 +77,58 @@ export default function Instagram() {
             </blockquote>
           </Card>
 
-          {/* Second Instagram Post */}
-          <Card className="p-6 flex items-center justify-center bg-white">
-            <blockquote 
-              className="instagram-media" 
-              data-instgrm-permalink="https://www.instagram.com/p/DMpOgPtzu1O/"
-              data-instgrm-version="14"
-              style={{
-                background: '#FFF',
-                border: 0,
-                borderRadius: '3px',
-                boxShadow: '0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15)',
-                margin: '1px',
-                maxWidth: '540px',
-                minWidth: '326px',
-                padding: 0,
-                width: 'calc(100% - 2px)'
-              }}
-              data-testid="embed-instagram-post-2"
-            >
-              <a href="https://www.instagram.com/p/DMpOgPtzu1O/" target="_blank" rel="noopener noreferrer">
-                View this post on Instagram
-              </a>
-            </blockquote>
-          </Card>
+          {/* Right Column - Posts 2 and 3 Stacked */}
+          <div className="flex flex-col gap-8">
+            {/* Second Instagram Post */}
+            <Card className="p-6 flex items-center justify-center bg-white flex-1">
+              <blockquote 
+                className="instagram-media" 
+                data-instgrm-permalink="https://www.instagram.com/p/DMpOgPtzu1O/"
+                data-instgrm-version="14"
+                style={{
+                  background: '#FFF',
+                  border: 0,
+                  borderRadius: '3px',
+                  boxShadow: '0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15)',
+                  margin: '1px',
+                  maxWidth: '540px',
+                  minWidth: '326px',
+                  padding: 0,
+                  width: 'calc(100% - 2px)'
+                }}
+                data-testid="embed-instagram-post-2"
+              >
+                <a href="https://www.instagram.com/p/DMpOgPtzu1O/" target="_blank" rel="noopener noreferrer">
+                  View this post on Instagram
+                </a>
+              </blockquote>
+            </Card>
+
+            {/* Third Instagram Post */}
+            <Card className="p-6 flex items-center justify-center bg-white flex-1">
+              <blockquote 
+                className="instagram-media" 
+                data-instgrm-permalink="https://www.instagram.com/p/DM3B-E4Ttza/"
+                data-instgrm-version="14"
+                style={{
+                  background: '#FFF',
+                  border: 0,
+                  borderRadius: '3px',
+                  boxShadow: '0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15)',
+                  margin: '1px',
+                  maxWidth: '540px',
+                  minWidth: '326px',
+                  padding: 0,
+                  width: 'calc(100% - 2px)'
+                }}
+                data-testid="embed-instagram-post-3"
+              >
+                <a href="https://www.instagram.com/p/DM3B-E4Ttza/" target="_blank" rel="noopener noreferrer">
+                  View this post on Instagram
+                </a>
+              </blockquote>
+            </Card>
+          </div>
         </div>
 
         {/* Call to Action */}
