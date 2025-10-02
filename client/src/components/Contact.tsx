@@ -48,7 +48,7 @@ export default function Contact() {
     {
       icon: <Mail className="w-6 h-6" />,
       title: "Email",
-      details: ["info@elitelibrary.com", "support@elitelibrary.com"]
+      details: ["elitelibraryjind@gmail.com"]
     },
     {
       icon: <Clock className="w-6 h-6" />,

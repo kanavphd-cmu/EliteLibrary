@@ -19,7 +19,7 @@ export default function Pricing() {
       duration: "per day",
       popular: false,
       features: [
-        "8-hour access",
+        "13-hour access",
         "Comfortable seating",
         "Free Wi-Fi",
         "Air conditioning",
@@ -32,12 +32,10 @@ export default function Pricing() {
       duration: "per month",
       popular: false,
       features: [
-        "Half day access daily",
+        "6 hours access daily",
         "Comfortable seating",
         "Free Wi-Fi",
-        "Air conditioning",
-        "Locker facility",
-        "Study materials support"
+        "Air conditioning"
       ]
     },
     {
@@ -50,8 +48,6 @@ export default function Pricing() {
         "Reserved seating option",
         "Free Wi-Fi",
         "Air conditioning",
-        "Locker facility",
-        "Study materials support",
         "Community access"
       ]
     },
@@ -65,8 +61,6 @@ export default function Pricing() {
         "Priority seating",
         "Free Wi-Fi",
         "Air conditioning",
-        "Personal locker",
-        "Study materials support",
         "Community access",
         "Extended hours access"
       ]

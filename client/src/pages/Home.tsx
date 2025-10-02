@@ -5,6 +5,7 @@ import Locations from "@/components/Locations"
 import Gallery from "@/components/Gallery"
 import Pricing from "@/components/Pricing"
 import Contact from "@/components/Contact"
+import { Instagram, Facebook } from "lucide-react"
 
 export default function Home() {
   return (
@@ -44,7 +45,7 @@ export default function Home() {
                   +91 94166 77234
                 </p>
                 <p data-testid="text-footer-email">
-                  info@elitelibrary.com
+                  elitelibraryjind@gmail.com
                 </p>
               </div>
             </div>
@@ -64,10 +65,36 @@ export default function Home() {
             </div>
           </div>
           
-          <div className="border-t border-gray-600 mt-8 pt-8 text-center">
-            <p className="text-sm text-gray-300" data-testid="text-footer-copyright">
-              © 2024 Elite Library. All rights reserved.
-            </p>
+          <div className="border-t border-gray-600 mt-8 pt-8">
+            <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+              <p className="text-sm text-gray-300" data-testid="text-footer-copyright">
+                © 2024 Elite Library. All rights reserved.
+              </p>
+              
+              <div className="flex items-center gap-4">
+                <span className="text-sm text-gray-300">Follow us:</span>
+                <a 
+                  href="https://www.instagram.com/elitelibraryjind/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-accent transition-colors"
+                  aria-label="Instagram"
+                  data-testid="link-instagram"
+                >
+                  <Instagram size={24} />
+                </a>
+                <a 
+                  href="https://www.facebook.com/p/Elite-Library-Jind-61579023485812/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-accent transition-colors"
+                  aria-label="Facebook"
+                  data-testid="link-facebook"
+                >
+                  <Facebook size={24} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </footer>
