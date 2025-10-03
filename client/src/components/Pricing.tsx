@@ -93,7 +93,7 @@ export default function Pricing() {
               )}
               
               <CardHeader className="text-center pb-4">
-                <CardTitle className="text-xl font-bold mb-6" data-testid={`text-plan-name-${index}`}>
+                <CardTitle className="text-xl font-bold mb-2" data-testid={`text-plan-name-${index}`}>
                   {plan.name}
                 </CardTitle>
                 <div>
