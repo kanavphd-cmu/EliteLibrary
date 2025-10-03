@@ -1,6 +1,14 @@
 import { useState } from "react"
 import { Card } from "@/components/ui/card"
 import { X } from "lucide-react"
+import Autoplay from "embla-carousel-autoplay"
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
 
 // Import library images
 import image1 from "@assets/IMG_2540_1759079760284.jpg"
@@ -41,31 +49,47 @@ export default function Gallery() {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {images.map((image, index) => (
-            <Card 
-              key={index} 
-              className="overflow-hidden cursor-pointer hover-elevate group"
-              onClick={() => openModal(image.src)}
-              data-testid={`card-gallery-${index}`}
-            >
-              <div className="relative">
-                <img
-                  src={image.src}
-                  alt={image.alt}
-                  className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-                  data-testid={`img-gallery-${index}`}
-                />
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
-                <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent">
-                  <p className="text-white text-sm" data-testid={`text-gallery-description-${index}`}>
-                    {image.description}
-                  </p>
-                </div>
-              </div>
-            </Card>
-          ))}
-        </div>
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          plugins={[
+            Autoplay({
+              delay: 3000,
+            }),
+          ]}
+          className="w-full"
+        >
+          <CarouselContent>
+            {images.map((image, index) => (
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <Card 
+                  className="overflow-hidden cursor-pointer hover-elevate group"
+                  onClick={() => openModal(image.src)}
+                  data-testid={`card-gallery-${index}`}
+                >
+                  <div className="relative">
+                    <img
+                      src={image.src}
+                      alt={image.alt}
+                      className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+                      data-testid={`img-gallery-${index}`}
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+                    <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent">
+                      <p className="text-white text-sm" data-testid={`text-gallery-description-${index}`}>
+                        {image.description}
+                      </p>
+                    </div>
+                  </div>
+                </Card>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious />
+          <CarouselNext />
+        </Carousel>
 
         {/* Modal */}
         {selectedImage && (
