@@ -16,7 +16,6 @@ export default function Navigation() {
   }
 
   const navItems = [
-    { label: 'Home', id: 'hero' },
     { label: 'About', id: 'about' },
     { label: 'Location', id: 'locations' },
     { label: 'Pricing', id: 'pricing' }
@@ -27,17 +26,21 @@ export default function Navigation() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex items-center">
+          <button 
+            onClick={() => window.location.reload()}
+            className="flex items-center hover:opacity-80 transition-opacity"
+            data-testid="button-home"
+          >
             <img 
               src={eliteLibraryLogo} 
               alt="Elite Library" 
-              className="h-10 w-auto mr-3"
+              className="h-14 w-auto mr-3"
               data-testid="logo-nav"
             />
-            <span className="font-bold text-xl text-primary" data-testid="text-brand-name">
+            <span className="font-bold text-2xl text-primary" data-testid="text-brand-name">
               ELITE LIBRARY
             </span>
-          </div>
+          </button>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
