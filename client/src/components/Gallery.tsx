@@ -12,22 +12,18 @@ import {
 
 // Import library images
 import image1 from "@assets/IMG_2540_1759079760284.jpg"
-import image2 from "@assets/IMG_2541_1759079760284.jpg"
 import image3 from "@assets/IMG_2542_1759079760285.jpg"
 import image4 from "@assets/IMG_2544_1759079760286.jpg"
 import image5 from "@assets/IMG_2545_1759079760286.jpg"
-import image6 from "@assets/IMG_2556_1759079760286.jpg"
 
 export default function Gallery() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null)
 
   const images = [
     { src: image1, alt: "Study area with individual desks", description: "Individual study pods with comfortable seating" },
-    { src: image2, alt: "Open study space", description: "Spacious study area with natural lighting" },
     { src: image3, alt: "Study halls with wood paneling", description: "Premium study halls with modern design" },
     { src: image4, alt: "Reading area with ambient lighting", description: "Quiet reading spaces with perfect ambiance" },
-    { src: image5, alt: "Modern study environment", description: "Clean, modern study environment" },
-    { src: image6, alt: "Air-conditioned study space", description: "Climate-controlled comfort for long study sessions" }
+    { src: image5, alt: "Modern study environment", description: "Clean, modern study environment" }
   ]
 
   const openModal = (imageSrc: string) => {
