@@ -53,6 +53,7 @@ export default function Gallery() {
           plugins={[
             Autoplay({
               delay: 3000,
+              stopOnInteraction: false,
             }),
           ]}
           className="w-full"
@@ -83,8 +84,8 @@ export default function Gallery() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
+          <CarouselPrevious className="!left-4" />
+          <CarouselNext className="!right-4" />
         </Carousel>
 
         {/* Modal */}
