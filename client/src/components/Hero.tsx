@@ -28,7 +28,7 @@ export default function Hero() {
         </h1>
         
         <p className="text-xl md:text-2xl mb-8 text-gray-200" data-testid="text-hero-subtitle">
-          Be a Reader, Be a Leader - The Elite Way
+          Be a Reader, Be a Leader <br className="md:hidden" />The Elite Way
         </p>
         
         <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto text-gray-300" data-testid="text-hero-description">
