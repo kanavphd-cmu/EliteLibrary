@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Menu, X } from "lucide-react"
+import { Menu, X, Phone } from "lucide-react"
 import eliteLibraryLogo from "@assets/elite_logo_1759441387794.png"
 
 export default function Navigation() {
@@ -36,12 +36,12 @@ export default function Navigation() {
               data-testid="logo-nav"
             />
             <span className="font-bold text-xl text-primary" data-testid="text-brand-name">
-              Elite Library
+              ELITE LIBRARY
             </span>
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
@@ -52,6 +52,14 @@ export default function Navigation() {
                 {item.label}
               </button>
             ))}
+            <a 
+              href="tel:+919416677234"
+              className="flex items-center gap-2 text-white bg-primary hover:bg-primary/90 px-4 py-2 rounded-md transition-colors"
+              data-testid="link-call"
+            >
+              <Phone className="w-4 h-4" />
+              <span className="font-medium">Call Now</span>
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -79,6 +87,14 @@ export default function Navigation() {
                 {item.label}
               </button>
             ))}
+            <a 
+              href="tel:+919416677234"
+              className="flex items-center gap-2 text-white bg-primary hover:bg-primary/90 px-4 py-2 mx-4 mt-2 rounded-md transition-colors justify-center"
+              data-testid="link-call-mobile"
+            >
+              <Phone className="w-4 h-4" />
+              <span className="font-medium">Call Now</span>
+            </a>
           </div>
         )}
       </div>
