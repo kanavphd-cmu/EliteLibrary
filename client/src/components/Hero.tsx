@@ -47,8 +47,7 @@ export default function Hero() {
           
           <Button 
             size="lg" 
-            variant="outline" 
-            className="border-white text-white hover:bg-white hover:text-primary backdrop-blur-sm bg-white/10 px-8 py-3"
+            className="bg-white text-primary hover:bg-white/90 px-8 py-3"
             onClick={() => scrollToSection('pricing')}
             data-testid="button-pricing"
           >
