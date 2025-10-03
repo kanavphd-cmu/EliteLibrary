@@ -63,7 +63,7 @@ export default function Gallery() {
         >
           <CarouselContent>
             {images.map((image, index) => (
-              <CarouselItem key={index}>
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <Card 
                   className="overflow-hidden cursor-pointer hover-elevate group"
                   onClick={() => openModal(image.src)}
@@ -73,7 +73,7 @@ export default function Gallery() {
                     <img
                       src={image.src}
                       alt={image.alt}
-                      className="w-full h-96 object-cover transition-transform duration-300 group-hover:scale-105"
+                      className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
                       data-testid={`img-gallery-${index}`}
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
