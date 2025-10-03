@@ -19,8 +19,7 @@ export default function Navigation() {
     { label: 'Home', id: 'hero' },
     { label: 'About', id: 'about' },
     { label: 'Location', id: 'locations' },
-    { label: 'Pricing', id: 'pricing' },
-    { label: 'Contact', id: 'contact' }
+    { label: 'Pricing', id: 'pricing' }
   ]
 
   return (
@@ -32,7 +31,7 @@ export default function Navigation() {
             <img 
               src={eliteLibraryLogo} 
               alt="Elite Library" 
-              className="h-10 w-10 mr-3"
+              className="h-10 w-auto mr-3"
               data-testid="logo-nav"
             />
             <span className="font-bold text-xl text-primary" data-testid="text-brand-name">
