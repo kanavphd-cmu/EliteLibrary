@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button"
-import heroImage from "@assets/ab43796d-555f-49ad-8852-c1883531b73a_1759442268872.png"
+import heroImage from "@assets/Generated Image October 03, 2025 - 12_41PM_1759509770748.png"
 
 export default function Hero() {
   const scrollToSection = (sectionId: string) => {
