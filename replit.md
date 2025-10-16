@@ -108,3 +108,15 @@ Preferred communication style: Simple, everyday language.
 
 **Session Management**
 - connect-pg-simple prepared for PostgreSQL session storage (not yet implemented)
+
+## GitHub Pages Deployment
+
+To publish the static site from this repository without changing the existing folder layout:
+
+1. Open a terminal at the repository root:
+   - **In Replit**: click the *Shell* tab and make sure you are in `/home/runner/<project>` (Replit opens here by default).
+   - **Locally**: clone/download the repo and open a terminal in the project folder.
+2. Install dependencies once with `npm install` (skip if you already ran this).
+3. Run `npm run build:pages` from that terminal. This invokes Vite with an overridden output directory so the compiled assets (including `index.html`) land in the top-level `docs/` folder that GitHub Pages can serve.
+4. Commit the generated `docs/` contents to the branch you deploy from (usually `main`). GitHub Pages automatically looks for `docs/index.html`, so no manual file shuffling is required.
+5. If you still need the Express server build, continue using `npm run build` or `npm run build:full`. Those commands keep emitting the production bundle to `dist/client`, and `server/vite.ts` now serves from that location when you run `npm start`.
